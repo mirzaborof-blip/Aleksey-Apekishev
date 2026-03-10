@@ -1,0 +1,5 @@
+{
+  "name": "Калькулятор ПЗ",
+  "description": "A calculator for estimating the cost of building a fence, based on material, length, height, and other parameters.",
+  "requestFramePermissions": []
+}
